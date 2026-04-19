@@ -1,0 +1,26 @@
+{
+  "name": "five-somewhere",
+  "author": "Luit van Drongelen",
+  "version": "0.1.0",
+  "keywords": ["pebble-app"],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "It's five o'clock somewhere",
+    "uuid": "9c22952e-b723-436e-9b2f-f06475ed2a2f",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "gabbro"
+    ],
+    "watchapp": {
+      "watchface": true
+    },
+    "messageKeys": [
+      "dummy"
+    ],
+    "resources": {
+      "media": []
+    }
+  }
+}
